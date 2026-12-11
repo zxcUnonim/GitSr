@@ -2,7 +2,7 @@
 using System;
 class App {
     static void Main() {
-        Console.WriteLine("Калькулятор");
+        Console.WriteLine("Калькулятор 7");
         int result = Subtract(30, 12);
         Console.WriteLine("Разность: " + result);
     }
